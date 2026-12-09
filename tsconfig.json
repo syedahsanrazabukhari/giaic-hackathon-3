@@ -23,7 +23,7 @@
         "name": "next"
       }
     ],
-    "baseUrl": ".", // Add this line to set the base URL to the root of your project
+    "baseUrl": ".", 
     "paths": {
       "@/*": [
         "./*"
